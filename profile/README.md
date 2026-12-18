@@ -5,6 +5,7 @@ Independent equity research, primary-source SEC filing briefs, and Form 13F supe
 - **Website:** [thevaluationstreet.com](https://thevaluationstreet.com)
 - **Editorial Standards & Methodology:** [thevaluationstreet.com/about](https://thevaluationstreet.com/about)
 - **Public MCP Server:** [`thevaluationstreet/mcp-server`](https://github.com/thevaluationstreet/mcp-server) (`POST https://thevaluationstreet.com/api/mcp`)
+- **Desktop One (D1) for Windows:** [thevaluationstreet.com/desktop](https://thevaluationstreet.com/desktop) — native multi-tab research desk with local Street Sheets, 5,100+ global equities & ETFs, and offline Excel models
 
 ## Official Channels
 
